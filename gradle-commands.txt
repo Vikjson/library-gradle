@@ -1,0 +1,26 @@
+Gradle-kommandon jag har använt:
+Viktoria Johansson
+
+./gradlew wrapper
+Skapar en wrapper för gradle så att programmet kan köras utan gradle-installation
+
+./gradlew clean
+Tar bort build-mappen med alla kompilerade filer
+
+./gradlew build
+Skapar en build-mapp och kompilerar alla klasser, kör tester och gör en jar-fil
+
+./gradlew test
+Kör tester och lägger resultat i build/reports/tests/test
+
+./gradlew javadoc
+Skapar javadoc i build/javadoc
+
+./gradlew jar
+skapar jar-filen i build/libs
+
+./gradlew run
+Kör programmet med Main-klassen
+
+java -jar build/libs/library-gradle-1.0-SNAPSHOT.jar
+Kör jar-filen med direkt sökväg

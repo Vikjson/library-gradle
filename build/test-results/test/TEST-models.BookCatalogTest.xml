@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="models.BookCatalogTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-19T14:02:05.648Z" hostname="DESKTOP-0K01SF5" time="0.099">
+  <properties/>
+  <testcase name="testAddABook()" classname="models.BookCatalogTest" time="0.073"/>
+  <testcase name="testFindBook()" classname="models.BookCatalogTest" time="0.009"/>
+  <testcase name="testFindBookIgnoringCase()" classname="models.BookCatalogTest" time="0.002"/>
+  <testcase name="testFindBookWithExtraSpaces()" classname="models.BookCatalogTest" time="0.0"/>
+  <testcase name="testFindBookThatDoesntExist()" classname="models.BookCatalogTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
